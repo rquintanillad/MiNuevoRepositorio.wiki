@@ -8,7 +8,7 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Documentación](https://github.com/rquintanillad/MiNuevoRepositorio/wiki/Documentaci%C3%B3n)
 
-[Proyecto](https://github.com/rquintanillad/MiNuevoRepositorio/wiki/Proyecto)
+[Proyecto](./Proyecto)
 
 [Screen de Sesiones](https://github.com/rquintanillad/MiNuevoRepositorio/wiki/Screen-de-Sesiones)
 
