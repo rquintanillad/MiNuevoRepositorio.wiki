@@ -1,0 +1,1 @@
+Scripts de sesiones tomadas desde la versión web del sistema
