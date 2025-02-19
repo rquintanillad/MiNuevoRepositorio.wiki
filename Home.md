@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Documentación del Proyecto](/documentacion.md)
+[Etapas de Desarrollo documentadas](https://github.com/rquintanillad/MiNuevoRepositorio/wiki/Etapas-de-Desarrollo-documentadas)
